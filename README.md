@@ -13,4 +13,4 @@ Lead Software Engineer at Capital One by day. The work below is personal, built 
 
 ## Independence
 
-Everything on this page and in these repositories is personal work by Brandon Fox, built on my own time and equipment. It is not affiliated with, endorsed by, or derived from the work of any employer, current or former, and does not represent their views, products or practices. Views, writing and code are my own. Principles at [First-ADE/PRINCIPLES.md](https://github.com/First-ADE/.github/blob/main/PRINCIPLES.md).
+Everything on this page and in these repositories is personal work by Brandon Fox, built on my own time and equipment. It is not affiliated with, endorsed by, or derived from the work of any employer, current or former, and does not represent their views, products or practices. Views, writing and code are my own. Principles at [brandon-fox/principles](https://github.com/brandon-fox/principles/blob/main/PRINCIPLES.md).
